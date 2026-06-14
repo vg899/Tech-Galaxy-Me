@@ -1,0 +1,6 @@
+{
+  "name": "Tech Galaxy Me",
+  "description": "A premium, Shopify-style multi-category e-commerce mobile-first store owned by Harshvardhan Tiwari based in Gonda, Uttar Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
